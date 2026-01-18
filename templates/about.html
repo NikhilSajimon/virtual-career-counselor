@@ -1,10 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% extends "base.html" %}
 
-</body>
-</html>
+{% block content %}
+<section class="about-section">
+    <h2>About Virtual Career Counselor</h2>
+    <p>This application is a web-based solution designed to help individuals navigate the complex job market using Generative AI.</p>
+    
+    <h3>Technical Implementation</h3>
+    <ul>
+        <li><strong>Backend:</strong> Flask (Python)</li>
+        <li><strong>Generative AI:</strong> Groq API for real-time career advice.</li>
+        <li><strong>Cloud Infrastructure:</strong> AWS DynamoDB for secure storage and AWS IAM for access control.</li>
+    </ul>
+    
+    <h3>Project Goals</h3>
+    <p>Our mission is to provide personalized, data-driven insights that enable users to develop essential skills and explore suitable educational courses effectively.</p>
+</section>
+{% endblock %}

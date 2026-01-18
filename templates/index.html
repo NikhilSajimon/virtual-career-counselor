@@ -1,10 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% extends "base.html" %}
 
-</body>
-</html>
+{% block content %}
+<section class="hero">
+    <h1>Empower Your Future with AI</h1>
+    <p>Your personalized Virtual Career Counselor driven by AWS and Groq AI.</p>
+    {% if not session.get('user') %}
+        <a href="{{ url_for('signup') }}" class="btn">Get Started for Free</a>
+    {% endif %}
+</section>
+
+<section class="features">
+    <div class="feature-card">
+        <h3>Career Path Exploration</h3>
+        <p>Input a career name to receive a comprehensive overview of skills needed and potential roles.</p>
+    </div>
+    <div class="feature-card">
+        <h3>Personalized Course Recommendations</h3>
+        <p>Leverage Groq's AI to discover tailored educational pathways based on your preferences.</p>
+    </div>
+    <div class="feature-card">
+        <h3>Job Market Insights</h3>
+        <p>Real-time data on in-demand skills, salary trends, and regional availability.</p>
+    </div>
+</section>
+{% endblock %}
